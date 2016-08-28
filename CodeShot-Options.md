@@ -28,3 +28,6 @@ When the toolbar is installed, it supports hotkeys to capture images:
 * `Ctrl + 1` will capture the x64dbg screen to png file
 * `Ctrl + 2` will capture the x64dbg screen to a jpeg file
 * `Ctrl + 3` will capture the x64dbg screen to a bitmap file.
+
+# Additional Information
+The CodeShot options dialog uses the [ModernUI](https://github.com/mrfearless/ModernUI) controls for win32 assembler framework
